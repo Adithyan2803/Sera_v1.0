@@ -1,0 +1,424 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Sera The Restocafe | Cafe and restaurant in Salem</title>
+<meta name="description" content="Coffee, pizzas, burgers, subs, shawarma and flame-grilled chicken at Sera The Restocafe, Ramakrishna Road, Salem.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--green:#12342b;--deep:#0c241d;--paper:#eef2ec;--mist:#d3ddd4;--gold:#f0b429;--ink:#14201b;--muted:#51625a;--veg:#2f9e5b}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{font:17px/1.6 Figtree,system-ui,sans-serif;color:var(--ink);background:var(--paper)}
+h1,h2,h3{font-family:"Bricolage Grotesque",Georgia,serif;line-height:1.05;letter-spacing:-.02em}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.wrap{max-width:1080px;margin:0 auto;padding:0 22px}
+header{position:sticky;top:0;z-index:5;background:var(--deep);color:#fff}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:58px}
+.logo{font:800 20px "Bricolage Grotesque",sans-serif;text-decoration:none}
+nav a{margin-left:22px;text-decoration:none;font-weight:500;font-size:15px;opacity:.85}
+nav a:hover{opacity:1;color:var(--gold)}
+.hero{background:var(--green);color:#fff;padding:84px 0 72px}
+.hero h1{font-size:clamp(40px,9vw,112px);font-weight:800;max-width:11ch}
+.hero p{max-width:46ch;margin:22px 0 30px;font-size:19px;color:#cfe0d6}
+.btn{display:inline-block;padding:13px 24px;border-radius:999px;font-weight:600;text-decoration:none;margin:0 10px 10px 0;border:2px solid var(--gold)}
+.btn.main{background:var(--gold);color:var(--deep)}
+.btn:hover{background:#fff;border-color:#fff;color:var(--deep)}
+.facts{margin-top:30px;color:#a9c2b4;font-size:15px}
+section{padding:72px 0}
+h2{font-size:clamp(34px,5vw,54px);margin-bottom:10px}
+.lead{color:var(--muted);max-width:56ch;margin-bottom:34px}
+.sig{background:var(--deep);color:#fff}
+.sig .lead{color:#a9c2b4}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(290px,100%),1fr));gap:18px}
+.card{background:var(--green);border-radius:18px;padding:26px;min-height:150px;display:flex;flex-direction:column;justify-content:space-between}
+.card h3{font-size:27px;margin:6px 0 18px}
+.card small{color:#a9c2b4;font-size:15px}
+.card b{color:var(--gold);font:700 24px "Bricolage Grotesque",sans-serif}
+.tools{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:22px}
+.tools button{font:600 15px Figtree,sans-serif;padding:8px 16px;border-radius:999px;border:1.5px solid var(--green);background:none;color:var(--green);cursor:pointer}
+.tools button[aria-pressed=true]{background:var(--green);color:#fff}
+#q{width:100%;max-width:380px;padding:12px 18px;border-radius:999px;border:1.5px solid var(--mist);font:inherit;margin-bottom:16px;background:#fff}
+.cat{margin-bottom:38px}
+.cat h3{font-size:30px;padding-bottom:8px;border-bottom:3px solid var(--green);margin-bottom:6px}
+.cat ul{list-style:none;padding:0;columns:2 340px;column-gap:48px}
+.cat li{display:flex;align-items:baseline;gap:8px;padding:9px 0;break-inside:avoid}
+.cat li i{flex:1;border-bottom:2px dotted var(--mist);transform:translateY(-4px)}
+.cat li b{font-weight:600}
+.v{width:9px;height:9px;border-radius:50%;background:var(--veg);flex:none;transform:translateY(-1px)}
+.note{color:var(--muted);font-size:15px}
+.empty{padding:30px 0;color:var(--muted)}
+.about{background:#fff}
+.about p{max-width:62ch;margin-bottom:14px}
+.visit{display:grid;gap:36px;grid-template-columns:1fr 1.3fr}
+.visit dt{font:700 20px "Bricolage Grotesque",sans-serif;margin-top:20px}
+.visit dd{color:var(--muted)}
+iframe{width:100%;height:100%;min-height:340px;border:0;border-radius:18px}
+footer{background:var(--deep);color:#a9c2b4;padding:30px 0;font-size:15px}
+@media(max-width:760px){.visit{grid-template-columns:1fr}.hero{padding:56px 0}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+#bar{position:fixed;top:0;left:0;height:4px;width:0;background:var(--gold);z-index:20}
+.hero{position:relative;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:1.25fr .75fr;gap:30px;align-items:center;position:relative}
+.art{position:relative;max-width:340px;justify-self:center;width:100%}
+.cup{width:100%;animation:bob 5s ease-in-out infinite}
+.steam path{animation:rise 3s ease-in-out infinite;transform-box:fill-box}
+.steam path:nth-child(2){animation-delay:.9s}.steam path:nth-child(3){animation-delay:1.8s}
+.badge{position:absolute;right:-8px;top:-20px;width:110px;animation:spin 18s linear infinite}
+.fl{position:absolute;font-size:38px;opacity:.85;animation:bob 6s ease-in-out infinite alternate;pointer-events:none}
+.w{display:inline-block;opacity:0;transform:translateY(40px) rotate(4deg);animation:up .8s cubic-bezier(.2,.8,.2,1) forwards;animation-delay:calc(var(--i)*.13s + .1s);margin-right:.22em}
+.btn.main{animation:glow 2.4s ease-in-out infinite}
+.mq{background:var(--gold);color:var(--deep);overflow:hidden;white-space:nowrap;padding:14px 0;font:700 20px "Bricolage Grotesque",sans-serif}
+.mq div{display:inline-block;animation:scroll 32s linear infinite}
+.mq:hover div{animation-play-state:paused}
+.mq span{margin:0 18px}
+.stats{background:#fff;padding:44px 0}
+.stats .wrap{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:24px;text-align:center}
+.stat p{font:800 clamp(40px,6vw,64px)/1 "Bricolage Grotesque",sans-serif;color:var(--green)}
+.stat small{color:var(--muted);font-size:16px}
+.rv{opacity:0;transform:translateY(26px);transition:opacity .7s,transform .7s cubic-bezier(.2,.7,.2,1)}
+.rv.in{opacity:1;transform:none}
+.card{border:2px solid transparent}
+.card.in{transition:transform .25s,border-color .25s}
+.card.in:hover{transform:translateY(-8px) rotate(-.8deg);border-color:var(--gold);transition-delay:0s!important}
+.card:hover b{display:inline-block;transform:scale(1.15)}
+.card b{transition:transform .25s}
+.cat{animation:pop .45s ease both}
+.cat li{transition:padding .2s,color .2s}
+.cat li:hover{padding-left:10px;color:var(--green)}
+.cat li:hover b{color:var(--ink)}
+.tools button{transition:background .2s,color .2s,transform .2s}
+.tools button:hover{transform:translateY(-2px)}
+.fab{position:fixed;right:18px;bottom:18px;z-index:9;background:var(--gold);color:var(--deep);font-weight:700;padding:14px 22px;border-radius:999px;text-decoration:none;box-shadow:0 8px 24px rgba(0,0,0,.28);animation:ring 2.2s infinite}
+@keyframes bob{50%{transform:translateY(-14px)}}
+@keyframes rise{0%{transform:translateY(16px);opacity:0}40%{opacity:.9}100%{transform:translateY(-20px);opacity:0}}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes up{to{opacity:1;transform:none}}
+@keyframes scroll{to{transform:translateX(-50%)}}
+@keyframes pop{from{opacity:0;transform:translateY(14px)}}
+@keyframes glow{50%{box-shadow:0 0 0 10px rgba(240,180,41,.25)}}
+@keyframes ring{0%{box-shadow:0 8px 24px rgba(0,0,0,.28),0 0 0 0 rgba(240,180,41,.7)}70%,100%{box-shadow:0 8px 24px rgba(0,0,0,.28),0 0 0 18px rgba(240,180,41,0)}}
+@media(max-width:760px){.hero .wrap{grid-template-columns:1fr}.art{max-width:240px}.fl{font-size:28px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.w,.rv{opacity:1!important;transform:none!important}}
+
+body{overflow-x:clip}
+.wrap{padding-left:max(22px,env(safe-area-inset-left));padding-right:max(22px,env(safe-area-inset-right))}
+.cat li span:not(.v){min-width:0;overflow-wrap:anywhere}
+.cat li b{white-space:nowrap}
+@media(min-width:1200px){.wrap{max-width:1180px}}
+@media(max-width:1000px){section{padding:60px 0}.hero{padding:64px 0 56px}}
+@media(max-width:760px){
+body{font-size:16px}
+section{padding:48px 0}
+.lead{margin-bottom:24px}
+.hero p{font-size:17px}
+.fl:nth-of-type(1),.fl:nth-of-type(2),.fl:nth-of-type(4){display:none}
+.badge{width:88px;right:-4px;top:-14px}
+.mq{font-size:17px;padding:11px 0}
+.stats{padding:32px 0}
+.tools{flex-wrap:nowrap;overflow-x:auto;scroll-snap-type:x proximity;position:sticky;top:58px;z-index:4;background:var(--paper);padding:10px 22px;margin:0 -22px 14px;scrollbar-width:none}
+.tools::-webkit-scrollbar{display:none}
+.tools button{flex:none;scroll-snap-align:center}
+#q{max-width:none}
+.cat h3{font-size:26px}
+iframe{min-height:300px}
+footer{padding-bottom:90px}
+.fab{right:14px;bottom:calc(14px + env(safe-area-inset-bottom));padding:12px 18px}
+}
+@media(max-width:560px){nav a:first-child{display:none}nav a{margin-left:16px}.btn{display:block;text-align:center;margin-right:0}}
+@media(max-width:360px){.logo{font-size:17px}nav a{margin-left:12px;font-size:14px}}
+@media(hover:none){.card.in:hover{transform:none;border-color:transparent}.card:hover b{transform:none}.cat li:hover{padding-left:0;color:inherit}.tools button:hover{transform:none}}
+@media(pointer:coarse){.tools button{padding:11px 18px}}
+</style>
+</head>
+<body>
+<div id="bar"></div>
+<a class="fab" href="tel:+919363723519">Call now</a>
+<header><div class="wrap"><a class="logo" href="#top">Sera The Restocafe</a><nav><a href="#signatures">Signatures</a><a href="#menu">Menu</a><a href="#visit">Visit</a></nav></div></header>
+
+<main id="top">
+<div class="hero">
+<span class="fl" style="left:3%;top:8%">🍕</span><span class="fl" style="left:46%;top:6%;animation-delay:-2s">☕</span><span class="fl" style="left:90%;top:70%;animation-delay:-1s">🍰</span><span class="fl" style="left:40%;bottom:5%;animation-delay:-3s">🍔</span><span class="fl" style="left:94%;top:10%;animation-delay:-4s">🍹</span>
+<div class="wrap">
+<div>
+<h1>Eat well. Stay a while.</h1>
+<p>Coffee, wood-fired style pizzas, burgers, shawarma and flame-grilled chicken, served on Ramakrishna Road in Salem.</p>
+<a class="btn main" href="#menu">See the menu</a><a class="btn" href="tel:+919363723519">Call 93637 23519</a>
+<p class="facts">Rated 4.6 on Google by 145 guests. Open daily, 10 AM to 11 PM.</p>
+</div>
+<div class="art">
+<svg class="badge" viewBox="0 0 120 120" aria-hidden="true"><defs><path id="c" d="M60 60m-46 0a46 46 0 1 1 92 0a46 46 0 1 1-92 0"/></defs><text font-size="12.5" fill="#f0b429" font-weight="600"><textPath href="#c" textLength="285" lengthAdjust="spacing">Open daily 10 AM to 11 PM, Salem</textPath></text></svg>
+<svg class="cup" viewBox="0 0 300 300" aria-hidden="true"><g class="steam" fill="none" stroke="#cfe0d6" stroke-width="6" stroke-linecap="round"><path d="M110 110c-14-18 14-30 0-52"/><path d="M150 112c-14-18 14-30 0-56"/><path d="M190 110c-14-18 14-30 0-52"/></g><ellipse cx="150" cy="262" rx="105" ry="16" fill="#0c241d"/><path d="M60 130h180v50c0 44-34 78-90 78s-90-34-90-78z" fill="#f4efe4"/><path d="M240 148c34-4 40 40 4 48" fill="none" stroke="#f4efe4" stroke-width="14" stroke-linecap="round"/><ellipse cx="150" cy="130" rx="90" ry="14" fill="#6b3f2a"/><ellipse cx="150" cy="130" rx="60" ry="8" fill="#8a5a3c"/></svg>
+</div>
+</div></div>
+<div class="mq" aria-hidden="true"><div id="mq"><span>Pizzas</span>🍕<span>Burgers</span>🍔<span>Shawarma</span>🌯<span>Frappes</span>🥤<span>Pastas</span>🍝<span>Subs</span>🥖<span>Quesadillas</span>🧀<span>Grilled chicken</span>🍗<span>Rice bowls</span>🍚<span>Desserts</span>🍰<span>Coffee</span>☕</div></div>
+<div class="stats"><div class="wrap">
+<div class="stat"><p><b data-to="150">150</b>+</p><small>dishes on the menu</small></div>
+<div class="stat"><p><b data-to="20">20</b></p><small>menu categories</small></div>
+<div class="stat"><p><b data-to="4.6" data-d="1">4.6</b></p><small>average Google rating</small></div>
+<div class="stat"><p>₹<b data-to="50">50</b></p><small>our cheapest tea</small></div>
+</div></div>
+<section class="sig" id="signatures"><div class="wrap">
+<h2>House signatures</h2>
+<p class="lead">The dishes with Sera’s name on them, plus the drink guests recommend most.</p>
+<div class="cards" id="cards"></div>
+</div></section>
+
+<section id="menu"><div class="wrap">
+<h2>Our menu</h2>
+<p class="lead">Over 150 dishes, from a ₹50 tea to a full flame-grilled chicken. Prices are in rupees.</p>
+<input id="q" type="search" placeholder="Search dishes, for example paneer or mocha" aria-label="Search the menu">
+<div class="tools" id="tabs"></div>
+<div id="list"></div>
+<p class="note"><span class="v" style="display:inline-block"></span> A green dot marks dishes labelled vegetarian on our printed menu.</p>
+</div></section>
+
+<section class="about"><div class="wrap">
+<h2>About Sera</h2>
+<p>Sera The Restocafe is a cafe and restaurant inside the TTDC building on Ramakrishna Road. Guests come for the calm, clean space and friendly service, and stay for a menu that runs from espresso and frappes to pizzas, pastas and grills.</p>
+<p>Bring friends, bring family, or settle in with a coffee and a brownie.</p>
+</div></section>
+
+<section id="visit"><div class="wrap visit">
+<div>
+<h2>Visit us</h2>
+<dl>
+<dt>Address</dt><dd>TTDC Building, Ramakrishna Road, Chinna Pudur, Salem, Tamil Nadu 636007</dd>
+<dt>Hours</dt><dd>Every day, 10 AM to 11 PM</dd>
+<dt>Phone</dt><dd><a href="tel:+919363723519">+91 93637 23519</a></dd>
+</dl>
+<p style="margin-top:26px"><a class="btn main" href="https://maps.google.com/?cid=2322731399162679549" target="_blank" rel="noopener" style="color:var(--deep)">Get directions</a></p>
+</div>
+<iframe title="Map showing Sera The Restocafe" loading="lazy" src="https://maps.google.com/maps?q=11.6705211,78.1512644&z=16&output=embed"></iframe>
+</div></section>
+</main>
+<footer><div class="wrap">Sera The Restocafe, Ramakrishna Road, Salem. Sample website, prices and hours to be confirmed with the cafe.</div></footer>
+
+<script>
+const RAW=`Starters & Appetizers
+Paneer Loaded Fries|190
+Cheesy Garlic Toast|150
+Tomato Basil Bruschetta|160
+Sizzling Garlic Butter Prawns|290
+Paneer Pops|170
+Masala French Fries|140
+Chicken Loaded Fries|220
+Nachos Grande|180
+Crispy Broccoli Fritters|180
+Herb Crusted Chicken Fingers|210
+Classic French Fries|120
+Cheese Melted Fries|160
+Sera’s Signature Wings|240
+
+Pizzas
+Mexican Fiesta Pizza|230
+Smoked Chicken And Mushroom|280
+Classic Margherita Suprema|180
+BBQ Chicken Pizza|260
+Spicy Paneer Tikka Pizza|240
+Crispy Chicken Pizza|260
+Basil Pesto Chicken Pizza|270
+Garden Harvest Veg Pizza|220
+Pesto Paneer Verde Pizza|240
+Herb Grilled Chicken Pizza|260
+Sera Signature Salsiccia Pizza|290
+BBQ Pulled Chicken Pizza|270
+Mushroom Truffle Pizza|250
+
+Burgers
+Smokey BBQ Chicken Burger|220
+Paneer Cheese Burger*|190
+Crispy Garden Veg Burger|150
+Nashville Chicken Burger|220
+Corn Cheese Burger*|160
+Fried Chicken Burger|190
+Double Smash Chicken Cheeseburger|260
+Dragon Mayo Chicken Burger|220
+Classic Chicken Burger|180
+Herb Grilled Chicken Burger|210
+Double Veg Burger|200
+
+Subs
+Sera Loaded Sub|280
+Nashville Crispy Chicken Sub|240
+Chicken Salami Sub|230
+Smokey Paneer Melt Sub*|200
+Chicken And Egg Sub|220
+Fried Chicken Sub|220
+Pesto Paneer Melt Sub|200
+Tuscan Garden Sub*|170
+Grilled Chicken Sub|230
+Truffle Mushroom Sub*|210
+
+Wraps
+The African Blaze Wrap|180
+Wild Mushroom Wrap|160
+Crispy Chicken Wrap|170
+Chicken And Egg Wrap|180
+Sera Signature Flame-Grilled Chicken Wrap|180
+Royal Paneer Wrap|170
+Spicy Chicken Wrap|170
+
+Quesadillas
+Smokey BBQ Pulled Crispy Chicken|250
+Mexican Paneer And Corn|210
+Cheesy Truffle Mushroom|230
+Sera Signature Chicken Quesadilla Platter|270
+
+Shawarma
+Sera Classic Shawarma (Roll)|130
+Sera Red Spiced Chicken Shawarma (Roll)|140
+Sera Classic Plate Shawarma|190
+Sera Red Spiced Plate Shawarma|200
+
+Pasta
+Creamy Tomato Pink Sauce Pasta|210
+Penne Al Pollo E Arrabbiata Piccante|240
+Creamy Chicken Basil Fusilli|250
+Classic Spaghetti Aglio E Olio*|210
+Grilled Chicken Alfredo Pasta|260
+Lasagna Classica Al Forno|290
+Creamy Alfredo Al Fungi*|180
+Penne All’Arrabbiata Classica*|190
+Basil Pesto Penne Pasta*|190
+
+Gourmet Rice Bowls
+Thai Royale Curry Bowl (Chicken)|260
+Tuscan Chicken Rice Bowl|250
+Pesto Chicken Rice Bowl|260
+Garden Veg Mediterranean Bowl|220
+Butter Garlic Mushroom Bowl*|230
+Royal Paneer Rice Bowl*|240
+Herb Roast Chicken & Mushroom Bowl|250
+
+Indo Asian Rice / Noodles
+Burnt Garlic And Corn Fried Rice / Noodles|180
+Grilled Chicken Fried Rice / Noodles|220
+Double Egg Burnt Garlic Fried Rice / Noodles|200
+Crispy Fried Chicken Fried Rice / Noodles|230
+Classic Fiery Schezwan Rice / Noodles|180
+Classic Fiery Schezwan Chicken Rice / Noodles|220
+Wild Mushroom Fried Rice / Noodles|190
+Cottage Paneer Fried Rice / Noodles|190
+
+Flame Grilled Specials
+Herb Spiced Grill Chicken (Quarter)|150
+Herb Spiced Grill Chicken (Half)|280
+Herb Spiced Grill Chicken (Full)|510
+
+Salads
+Chicken Spicy Salad|250
+Tandoori Paneer Salad|220
+Mushroom Pesto Salad|190
+Chicken Cilantro Salad|230
+Mediterranean Greek Salad With Creamy Feta|180
+Pesto Grilled Chicken Salad|240
+Chicken Caesar Salad|230
+
+Soups
+Sweet Corn Soup|120
+Creamy Chicken Soup|160
+Chicken Clear Soup|130
+Veg Clear Soup|110
+Cream Of Mushroom Soup|140
+Chicken Celery Soup|150
+
+Hot Coffee
+Espresso (Single, 30 ml)|90
+Espresso (Double, 60 ml)|130
+Cappuccino (Regular)|180
+Cappuccino (Large)|220
+Café Latte|190
+Americano|170
+Spanish Latte|210
+Café Mocha|200
+Pistachio Latte|240
+Salted Caramel Velvet Latte|220
+
+Iced Coffee
+Iced Americano|190
+Iced Matcha Latte|220
+Salted Caramel Cloud Foam Latte|220
+Iced Latte|210
+Iced Spanish Latte|210
+Iced Ube Coconut Latte|220
+Classic Affogato|180
+Espresso Tonic With Citrus|190
+Tiramisu Latte|240
+
+Cold Coffee & Frappes
+Choco Frappe|180
+Pistachio Frappe|180
+Almond Frappe|180
+Biscoff Frappe|170
+Classic Mocha Frappe|190
+Avocado Frappe|180
+Matcha Frappe|180
+Tiramisu Frappe|190
+Royal Kashmiri Saffron Frappe|190
+Cream And Cookies Frappe|180
+Brownie Frappe|190
+
+Refreshers & Coolers
+Blue Lime|110
+Triple Berry Mojito|120
+Green Apple And Basil Sparkler|120
+Cinderella Spritz|130
+Virgin Passion Fruit And Mint Fizz|120
+Blootony|110
+Fresh Lime Soda|80
+
+Artisanal Teas
+Masala Chai|60
+Blue Velvet Tea|50
+Hibiscus Tea|50
+Ginger Honey Tea|50
+
+Desserts
+Biscoff Crunch Sizzling Brownie|250
+Mango Panna Cotta|170
+Apple Tart|140
+Triple Chocolate Brownie|150
+Classic Tiramisu|180
+Warm Brownie With Ice Cream|160
+Walnut Brownie|130
+Lotus Biscoff Cheesecake|220
+Blueberry Cheesecake|210
+
+Cookies (2 pieces)
+Healthy Oats Cookie|80
+Choco Chip Cookie|80
+Mixed Nuts Cookie|90
+Roasted Almond Cookie|90`;
+const MENU=RAW.split("\n\n").map(b=>{const l=b.trim().split("\n");return{cat:l[0],items:l.slice(1).map(s=>{const[n,p]=s.split("|");return{name:n.replace("*",""),veg:n.includes("*"),price:+p}})}});
+const SIG=["Sera Signature Salsiccia Pizza","Sera’s Signature Wings","Sera Signature Flame-Grilled Chicken Wrap","Sera Signature Chicken Quesadilla Platter","Sera Loaded Sub","Triple Berry Mojito"];
+const $=id=>document.getElementById(id);
+$("cards").innerHTML=SIG.map(n=>{for(const c of MENU){const i=c.items.find(x=>x.name===n);if(i)return`<div class="card"><div><small>${c.cat}</small><h3>${n}</h3></div><b>₹${i.price}</b></div>`}}).join("");
+let active="All";
+const tabs=["All",...MENU.map(c=>c.cat)];
+$("tabs").innerHTML=tabs.map(t=>`<button aria-pressed="${t==="All"}">${t}</button>`).join("");
+$("tabs").onclick=e=>{if(e.target.tagName!=="BUTTON")return;e.target.scrollIntoView({inline:"center",block:"nearest",behavior:"smooth"});active=e.target.textContent;[...$("tabs").children].forEach(b=>b.setAttribute("aria-pressed",b===e.target));render()};
+$("q").oninput=render;
+function render(){
+const q=$("q").value.trim().toLowerCase();
+const out=MENU.filter(c=>active==="All"||c.cat===active).map(c=>{
+const it=c.items.filter(i=>!q||i.name.toLowerCase().includes(q));
+return it.length?`<div class="cat"><h3>${c.cat}</h3><ul>${it.map(i=>`<li>${i.veg?'<span class="v" title="Vegetarian"></span>':""}<span>${i.name}</span><i></i><b>₹${i.price}</b></li>`).join("")}</ul></div>`:""}).join("");
+$("list").innerHTML=out||'<p class="empty">No dishes match that search. Try a shorter word.</p>'}
+render();
+
+const rm=matchMedia("(prefers-reduced-motion:reduce)").matches;
+const h=document.querySelector(".hero h1");
+h.innerHTML=h.textContent.split(" ").map((w,i)=>`<span class="w" style="--i:${i}">${w}</span>`).join("");
+const mq=$("mq");mq.innerHTML+=mq.innerHTML;
+function count(el){const to=+el.dataset.to,d=+(el.dataset.d||0);if(rm)return;let t0;const f=t=>{t0??=t;const p=Math.min((t-t0)/1400,1);el.textContent=(to*(1-Math.pow(1-p,3))).toFixed(d);if(p<1)requestAnimationFrame(f)};requestAnimationFrame(f)}
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("in");e.target.querySelectorAll("[data-to]").forEach(count);io.unobserve(e.target)}}),{threshold:.15});
+document.querySelectorAll(".card,.stat,.about p,.visit>*").forEach((el,i)=>{el.classList.add("rv");el.style.transitionDelay=(i%4)*90+"ms";io.observe(el)});
+addEventListener("scroll",()=>{$("bar").style.width=scrollY/(document.documentElement.scrollHeight-innerHeight)*100+"%"},{passive:true});
+</script>
+</body>
+</html>
